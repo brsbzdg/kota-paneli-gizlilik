@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';img-src 'self' data:;base-uri 'none';form-action 'none'">
+<title>Kota Paneli · Gizlilik politikası</title>
+<style>
+:root{color-scheme:light dark;--ink:#122b42;--sub:#415970;--paper:#f7fafb;--line:#d7e2e7;--accent:#006859;--tint:#e0f5ee;--warn:#854c04;--soft:#fff0c8}
+@media(prefers-color-scheme:dark){:root{--ink:#edf6ff;--sub:#b7cbdb;--paper:#101f30;--line:#31495e;--accent:#77e9cb;--tint:#133a3e;--soft:#473714;--warn:#ffdf9b}}
+*{box-sizing:border-box}body{margin:0 auto;background:var(--paper);color:var(--ink);font:17px/1.64 "Segoe UI",system-ui,sans-serif;max-width:1110px;padding:0 5vw 6rem}
+header{padding:1.25rem 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;font-weight:650}
+header span{font-weight:500;margin-left:auto;color:var(--sub);font-size:.86rem}
+main{display:grid;grid-template-columns:1fr 3fr;gap:4vw}nav{align-self:start;position:sticky;top:2rem;margin-top:3rem;font-size:.94rem}nav a{display:block;padding:6px 0;text-decoration:none;color:var(--sub)}nav a:hover,nav a:focus{color:var(--accent);text-decoration:underline}article{min-width:0}
+h1{font-size:clamp(32px,4vw,46px);line-height:1.12;margin:2.8rem 0 1rem;letter-spacing:-.03em}
+h2{font-size:1.35rem;line-height:1.27;margin:2.2rem 0 .6rem;scroll-margin-top:1rem}p{margin:.6rem 0}li{margin:.5rem 0}ul{padding-left:1.3rem}
+small{color:var(--sub)}aside{font-size:.94rem;background:var(--soft);color:var(--warn);padding:.65rem 1rem;border-radius:10px;margin:1rem 0}
+strong,a{color:var(--accent)}code{font-size:.9em;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.55rem .75rem;border-bottom:1px solid var(--line)}th{background:var(--tint)}footer{margin-top:2rem;border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:780px){main{display:block}nav{display:none}body{font-size:16px}h1{margin-top:1.75rem}header span{font-size:.75rem}}
+@media print{nav{display:none}main{display:block}h2{break-after:avoid}body{font-size:11pt}}
+</style></head>
+<body><header><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#123147"/><path d="M9 25a11 11 0 1 1 18 0" fill="none" stroke="#63e1be" stroke-width="3.2" stroke-linecap="round"/><path d="M18 21l6-8" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="21" r="2.5" fill="#fff"/></svg>Kota Paneli<span>Windows · 4.10.0</span></header>
+<main><nav aria-label="İçindekiler"><strong>Bu sayfada</strong><a href="#veri">İşlenen bilgiler</a><a href="#baglanti">Bağlantılar</a><a href="#saklama">Kayıt ve yedekler</a><a href="#secim">Tercihleriniz</a><a href="#yayinci">Yayıncı</a></nav>
+<article><h1>Gizlilik politikası</h1>
+<small>Yayıncı · brsbzdgg &nbsp; / &nbsp; Windows MSIX ve tarayıcı uzantısı</small>
+
+<p>Kota Paneli, kalan kullanım haklarınızı ve aboneliklerinizi izlemenizi sağlar. Ölçüm geçmişiniz bilgisayarınızda tutulur. Uygulama bu geçmişi yayıncının sunucusuna yüklemez.</p>
+<h2 id="veri">Hangi bilgiler işlenir?</h2>
+<p>Yerel hesap adları, hizmet seçimleri, kullanım oranları, kalan haklar, bakiye, ölçüm ve yenilenme zamanları, abonelik bilgileri ve tercihleriniz işlenir. Bu bilgiler bildirimler, geçmiş grafikleri ve tüketim tahminleri için kullanılır.</p>
+<p>Elle değer girebilir veya desteklenen istemcileri bağlayabilirsiniz. Yerel tarama, kurulu programları bulmak için bilinen konumları ve uygulama imzalarını kontrol eder. Kurulum ekranı ayrıca son 24 saatte Windows tarafından engellenen Kota.exe veya KotaPaneli.exe dosyalarını denetlemek için en yeni 300 ilgili olay kaydına kadar inceleyebilir. İsteğiniz üzerine oluşturulan tanılama dosyasına istemci ve tarayıcı durumu, çalışma modu, bağlantı ve denetim sonucu yazılır. Dosya otomatik olarak gönderilmez.</p>
+<h2 id="baglanti">Bilgiler nereye gider?</h2>
+<ul>
+<li><strong>Yerel istemciler.</strong> Seçtiğiniz hizmetlerin kota sorguları, ilgili istemciler ve oturumlar üzerinden sağlayıcıya ulaşabilir. Claude Code durum satırından gelen kullanım bilgileri yerel olarak işlenir. MSIX sürümünün bağlantı ayarı ayrı klasörde saklanır. İsterseniz Claude Code’un seçtiğiniz boş klasörde arka planda başlatılmasına izin verebilirsiniz.</li>
+<li><strong>Tarayıcı uzantısı.</strong> İzin verdiğiniz kullanım sayfalarındaki bilgiler yerelde ayrıştırılır. Seçtiğiniz özelliklere göre açık sekme veya isteğiniz üzerine pano içeriği okunabilir. Ayrıştırılan ölçümler yerel köprüyle masaüstü uygulamasına iletilir. Tarayıcı profilinde hesap seçimi, sonuçlar ve zamanlama bilgileri tutulabilir. İzin verdiğinizde Google kullanım sayfaları zamanlanmış ölçüm için açılabilir.</li>
+<li><strong>Uzantı olmadan Chrome okuması.</strong> Standart modda tek hesap kullanıyorsanız, tarayıcı bağlantısını kurmadıysanız ve Google tarayıcı hizmetini açtıysanız panel uygun Chrome penceresini beş saniyede bir kontrol edebilir. Windows erişilebilirlik arayüzü üzerinden başlık ve adresi denetler. Eşleşen Gemini ve Google One kullanım sayfalarındaki belirli alanları okur. Bu yöntem Chrome profil dosyalarını veya çerezlerini okumaz. Durdurmak için ilgili tarayıcı hizmetlerini kapatabilirsiniz.</li>
+<li><strong>İsteğe bağlı API bağlantıları.</strong> DeepSeek veya OpenRouter için girdiğiniz anahtar HTTPS üzerinden yalnız ilgili sağlayıcıya gönderilir. Panel, anahtarı açık oturum süresince bellekte tutar. Hesabı değiştirince veya paneli kapatınca bağlantı kesilir.</li>
+</ul>
+<p>İlgili sağlayıcılar çevrimiçi sorguları kendi gizlilik kurallarına göre işler. Windows ve Microsoft Store dağıtım ve tanılama hizmetlerini bağımsız yönetir. Bu gizlilik sayfasını ziyaret ettiğinizde GitHub Pages, güvenlik amacıyla IP adresinizi kaydeder ve saklar. Sayfaya analiz veya reklam betiği eklenmemiştir.</p>
+<h2 id="saklama">Yerel kayıtlar ve yedekler</h2>
+<p>MSIX sürümü kayıtları Windows kullanıcı profilinizdeki <code>%LOCALAPPDATA%\KotaPaneliMSIXDeneme</code> klasöründe tutar. Tarayıcı bağlantısı için geçerli kullanıcıya ait Chrome ve Edge kayıtları oluşturulabilir.</p>
+<table><thead><tr><th scope="col">Kayıt türü</th><th scope="col">Varsayılan saklama</th></tr></thead><tbody>
+<tr><td>Ayrıntılı ölçümler</td><td>30 gün</td></tr><tr><td>Saatlik özetler</td><td>90 gün</td></tr><tr><td>Günlük özetler</td><td>365 gün</td></tr><tr><td>Otomatik yedekler</td><td>Son 3 yedek</td></tr>
+</tbody></table>
+<p>Saklama ayarları ve bakım işlemleri bu süreleri etkileyebilir. Son değerler, tercihler ve hesap kayıtları daha uzun süre kalabilir. Dışa aktarılan CSV ve ZIP dosyaları seçtiğiniz konumda kalır. Tüm hesapların ZIP yedeği hesap listesini ve veritabanı kopyalarını içerir. Bu dosyaları ve yerel klasöre erişimi koruyun. Yerel kayıtlar Windows kullanıcı profilinin erişim izinlerine dayanır. CSV ve ZIP kopyalarını güvenli bir konumda tutun.</p>
+<h2 id="secim">Tercihleriniz ve silme</h2>
+<p>Geçmişi inceleyebilir, dışa aktarabilir ve Ayarlar bölümünde yedek oluşturabilirsiniz. “Yalnızca yerel” modunu seçebilir, zamanlamayı kapatabilir ve uzantının site ya da pano izinlerini geri alabilirsiniz.</p>
+<p>Kaldırmadan önce uygulama içinden tarayıcı ve Claude bağlantılarını ayırın. Kaldırma işleminden sonra yerel dosyalar kalabilir. Tam silme için korumak istediğiniz verileri yedekleyin. Panel kapalıyken yalnız MSIX sürümüne ait klasörü, deneme uzantısını ve artık kullanılmayan harici kopyaları ayrı ayrı kaldırın.</p>
+<h2 id="yayinci">Yayıncı</h2>
+<p>Yayıncı · brsbzdgg</p>
+<footer><small>Yürürlük tarihi · 17 Aralık 2026</small></footer>
+</article></main></body></html>
